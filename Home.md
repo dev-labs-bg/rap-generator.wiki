@@ -3,8 +3,8 @@ Generate lyrics based on previews songs for one artist or for multiple artists. 
 
 # Sprint summary (Project background)
 Here you can find details about current state of the project, what we achieved and what's next.
-- [EN](summary-EN.md)
-- [BG](summary.md)
+- [EN](https://github.com/dev-labs-bg/rap-generator/wiki/summary-EN.md)
+- [BG](https://github.com/dev-labs-bg/rap-generator/wiki/summary.md)
 
 # Sprint demo
 - [BG]()
