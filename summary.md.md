@@ -32,14 +32,14 @@ TL;DR: Генератор за рап песни + сайт където мож�
 - Аз поех предизвикателството да се въобразя на fron-end developer и да направя landing page-a. Като технологии използвах HTML, CSS, Bootstrap, JS, AJAX.
 
 # Ден втори, трети, четвърти, пети - лични мемоари
-- [Явка](yavka-summary.md)
-- [Мони](moni-summary.md)
-- [Веско](vesko-summary.md)
+- [Явка](https://github.com/dev-labs-bg/rap-generator/wiki/yavka-summary.md)
+- [Мони](https://github.com/dev-labs-bg/rap-generator/wiki/moni-summary.md)
+- [Веско](https://github.com/dev-labs-bg/rap-generator/wiki/vesko-summary.md)
 
 
 # Какво постигнахме?
-- Имаме 2 API. Единият [Generator](yavka-summary.md), другия [Audio-Video](vesko-summary.md).
-- Имаме 1 landing page [за ползване на горните два](moni-summary.md).
+- Имаме 2 API. Единият [Generator](https://github.com/dev-labs-bg/rap-generator/wiki/yavka-summary.md), другия [Audio-Video](https://github.com/dev-labs-bg/rap-generator/wiki/vesko-summary.md).
+- Имаме 1 landing page [за ползване на горните два](https://github.com/dev-labs-bg/rap-generator/wiki/moni-summary.md).
 
 # Demo
 - [BG](http://yavor-ivanov.net:6969/)
