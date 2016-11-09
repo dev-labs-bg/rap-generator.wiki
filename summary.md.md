@@ -42,7 +42,7 @@ TL;DR: Генератор за рап песни + сайт където мож�
 - Имаме 1 landing page [за ползване на горните два](https://github.com/dev-labs-bg/rap-generator/wiki/moni-summary.md).
 
 # Demo
-- [BG](http://yavor-ivanov.net:6969/)
+- [BG](https://rap-generator.devlabs-projects.com)
 
 # Какво следва?
 - Веско работи над auto tune, за да превърне гласовете ни в този на Криско!
