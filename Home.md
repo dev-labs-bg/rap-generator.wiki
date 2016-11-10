@@ -17,7 +17,7 @@ Files under the `web/` path does not require a specific server setup.
 
 You could use them with apache/nginx default configuration. 
 
-For development you can start a basic python web server using `python -m SimpleHTTPServer 1337` inside the `web/` folder and view the files on `http://localhost:
+For development you can start a basic python web server using `python -m SimpleHTTPServer 1337` inside the `web/` folder and view the files on [http://localhost:1337](http://localhost:1337)
 
 ### Audio API
 
